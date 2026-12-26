@@ -10,3 +10,6 @@ https://bwayoemmanuelwordtvandradiofm.netlify.app/
 4. Extract the artifact and install `app-debug.apk` on your Android phone.
 
 The APK is unsigned for Play Store release; it is suitable for direct testing/installation. Live channel and radio availability depends on the website's stream providers and internet connection.
+
+
+Build trigger update: 2026-12-26
